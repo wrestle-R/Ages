@@ -11,4 +11,8 @@ export const birthdays = [
   { name: "Mayank", date: "2005-06-13", time: "11:50" },
 ] as const
 
-export type Birthday = (typeof birthdays)[number]
+export type Birthday = Readonly<{
+  name: string
+  date: string
+  time: string
+}>

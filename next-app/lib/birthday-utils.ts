@@ -44,28 +44,29 @@ export function birthdayParts(person: Birthday) {
 
 export function isBirthdayToday(person: Birthday, now: Date) {
   const today = indiaDate(now)
+  const anniversary = indiaDate(new Date(birthdayMomentInYear(person, today.year)))
+  return today.month === anniversary.month && today.day === anniversary.day
+}
+
+function birthdayMomentInYear(person: Birthday, year: number) {
   const birth = birthdayParts(person)
-  return today.month === birth.month && today.day === birth.day
+  // Date.UTC rolls February 29 to March 1 in a non-leap year. Use the same
+  // anniversary for the celebration, countdown and age interpolation.
+  return Date.UTC(year, birth.month - 1, birth.day, birth.hour, birth.minute) -
+    INDIA_OFFSET_MS
 }
 
 export function nextBirthdayMoment(person: Birthday, now: Date) {
   const today = indiaDate(now)
-  const birth = birthdayParts(person)
-  const moment = (year: number) =>
-    Date.UTC(year, birth.month - 1, birth.day, birth.hour, birth.minute) -
-    INDIA_OFFSET_MS
-
-  const thisYear = moment(today.year)
-  return thisYear > now.getTime() ? thisYear : moment(today.year + 1)
+  const thisYear = birthdayMomentInYear(person, today.year)
+  return thisYear > now.getTime() ? thisYear : birthdayMomentInYear(person, today.year + 1)
 }
 
 // Interpolate between birthday anniversaries so a year turns over at the
 // recorded birth time, including years containing a leap day.
 export function currentAge(person: Birthday, now: Date) {
   const birth = birthdayParts(person)
-  const anniversary = (year: number) =>
-    Date.UTC(year, birth.month - 1, birth.day, birth.hour, birth.minute) -
-    INDIA_OFFSET_MS
+  const anniversary = (year: number) => birthdayMomentInYear(person, year)
   let year = indiaDate(now).year
   if (now.getTime() < anniversary(year)) year -= 1
   const previous = anniversary(year)

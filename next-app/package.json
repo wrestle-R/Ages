@@ -9,7 +9,8 @@
     "start": "next start",
     "lint": "eslint",
     "format": "prettier --write \"**/*.{ts,tsx,css}\"",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test:regression": "node --test ../test/regression/run.cjs"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",

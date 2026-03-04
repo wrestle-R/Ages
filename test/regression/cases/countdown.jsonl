@@ -4,3 +4,5 @@
 {"name":"count down 1 seconds","kind":"countdown","now":"2026-02-04T00:00:00Z","target":1770163201000,"expected":{"days":0,"hours":0,"minutes":0,"seconds":1}}
 {"name":"count down 59 seconds","kind":"countdown","now":"2026-02-04T00:00:00Z","target":1770163259000,"expected":{"days":0,"hours":0,"minutes":0,"seconds":59}}
 {"name":"count down 60 seconds","kind":"countdown","now":"2026-02-04T00:00:00Z","target":1770163260000,"expected":{"days":0,"hours":0,"minutes":1,"seconds":0}}
+{"name":"count down 61 seconds","kind":"countdown","now":"2026-02-04T00:00:00Z","target":1770163261000,"expected":{"days":0,"hours":0,"minutes":1,"seconds":1}}
+{"name":"count down 3599 seconds","kind":"countdown","now":"2026-02-04T00:00:00Z","target":1770166799000,"expected":{"days":0,"hours":0,"minutes":59,"seconds":59}}

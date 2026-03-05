@@ -1,1 +1,2 @@
 {"name":"celebrate a leap birthday on March 1 in 2026","kind":"today","person":{"name":"Leap birthday","date":"2000-02-29","time":"00:00"},"now":"2026-02-28T18:30:00Z","expected":true}
+{"name":"Birthday 02-28 23:30 today at 2026 anniversary +0s","kind":"today","person":{"name":"Birthday 02-28 23:30","date":"2000-02-28","time":"23:30"},"now":"2026-02-28T18:00:00Z","expected":true}

@@ -9,3 +9,4 @@
 {"name":"Birthday 01-01 02:37 today at 2100 anniversary +1s","kind":"today","person":{"name":"Birthday 01-01 02:37","date":"2000-01-01","time":"02:37"},"now":"2099-12-31T21:07:01Z","expected":true}
 {"name":"Birthday 03-01 00:00 today at 2027 anniversary +0s","kind":"today","person":{"name":"Birthday 03-01 00:00","date":"2000-03-01","time":"00:00"},"now":"2027-02-28T18:30:00Z","expected":true}
 {"name":"Birthday 01-01 02:37 today at 2025 anniversary -1s","kind":"today","person":{"name":"Birthday 01-01 02:37","date":"2000-01-01","time":"02:37"},"now":"2024-12-31T21:06:59Z","expected":true}
+{"name":"Birthday 06-13 23:30 today at 2030 anniversary +1s","kind":"today","person":{"name":"Birthday 06-13 23:30","date":"2000-06-13","time":"23:30"},"now":"2030-06-13T18:00:01Z","expected":true}

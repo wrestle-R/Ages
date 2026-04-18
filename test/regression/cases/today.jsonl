@@ -35,3 +35,4 @@
 {"name":"Birthday 01-01 02:37 today at 2030 anniversary +1s","kind":"today","person":{"name":"Birthday 01-01 02:37","date":"2000-01-01","time":"02:37"},"now":"2029-12-31T21:07:01Z","expected":true}
 {"name":"Birthday 12-31 00:00 today at 2030 anniversary +0s","kind":"today","person":{"name":"Birthday 12-31 00:00","date":"2000-12-31","time":"00:00"},"now":"2030-12-30T18:30:00Z","expected":true}
 {"name":"Birthday 09-30 23:30 today at 2025 anniversary -1s","kind":"today","person":{"name":"Birthday 09-30 23:30","date":"2000-09-30","time":"23:30"},"now":"2025-09-30T17:59:59Z","expected":true}
+{"name":"Birthday 02-28 02:37 today at 2024 anniversary +1s","kind":"today","person":{"name":"Birthday 02-28 02:37","date":"2000-02-28","time":"02:37"},"now":"2024-02-27T21:07:01Z","expected":true}

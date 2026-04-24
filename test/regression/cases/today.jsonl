@@ -44,3 +44,4 @@
 {"name":"Birthday 03-01 00:00 today at 2100 anniversary -1s","kind":"today","person":{"name":"Birthday 03-01 00:00","date":"2000-03-01","time":"00:00"},"now":"2100-02-28T18:29:59Z","expected":false}
 {"name":"Birthday 11-12 00:00 today at 2099 anniversary +1s","kind":"today","person":{"name":"Birthday 11-12 00:00","date":"2000-11-12","time":"00:00"},"now":"2099-11-11T18:30:01Z","expected":true}
 {"name":"Birthday 02-28 00:00 today at 2100 anniversary +1s","kind":"today","person":{"name":"Birthday 02-28 00:00","date":"2000-02-28","time":"00:00"},"now":"2100-02-27T18:30:01Z","expected":true}
+{"name":"Birthday 02-29 23:30 today at 2026 anniversary -1s","kind":"today","person":{"name":"Birthday 02-29 23:30","date":"2000-02-29","time":"23:30"},"now":"2026-03-01T17:59:59Z","expected":true}

@@ -48,3 +48,4 @@
 {"name":"Birthday 06-13 02:37 next at 2028 anniversary +1s","kind":"next","person":{"name":"Birthday 06-13 02:37","date":"2000-06-13","time":"02:37"},"now":"2028-06-12T21:07:01Z","expected":1875992820000}
 {"name":"Birthday 03-22 02:37 next at 2030 anniversary +0s","kind":"next","person":{"name":"Birthday 03-22 02:37","date":"2000-03-22","time":"02:37"},"now":"2030-03-21T21:07:00Z","expected":1931893620000}
 {"name":"Birthday 09-30 00:00 next at 2104 anniversary -1s","kind":"next","person":{"name":"Birthday 09-30 00:00","date":"2000-09-30","time":"00:00"},"now":"2104-09-29T18:29:59Z","expected":4252156200000}
+{"name":"Birthday 01-01 02:37 next at 2025 anniversary +1s","kind":"next","person":{"name":"Birthday 01-01 02:37","date":"2000-01-01","time":"02:37"},"now":"2024-12-31T21:07:01Z","expected":1767215220000}

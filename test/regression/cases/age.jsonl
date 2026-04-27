@@ -10,3 +10,4 @@
 {"name":"Birthday 09-30 02:37 turns 99 in 2099","kind":"age","person":{"name":"Birthday 09-30 02:37","date":"2000-09-30","time":"02:37"},"now":"2099-09-29T21:07:00Z","expected":99}
 {"name":"Birthday 01-01 13:15 turns 27 in 2027","kind":"age","person":{"name":"Birthday 01-01 13:15","date":"2000-01-01","time":"13:15"},"now":"2027-01-01T07:45:00Z","expected":27}
 {"name":"Birthday 09-30 23:30 turns 25 in 2025","kind":"age","person":{"name":"Birthday 09-30 23:30","date":"2000-09-30","time":"23:30"},"now":"2025-09-30T18:00:00Z","expected":25}
+{"name":"Birthday 01-01 02:37 turns 25 in 2025","kind":"age","person":{"name":"Birthday 01-01 02:37","date":"2000-01-01","time":"02:37"},"now":"2024-12-31T21:07:00Z","expected":25}

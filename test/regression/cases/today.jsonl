@@ -60,3 +60,4 @@
 {"name":"Birthday 03-22 00:00 today at 2027 anniversary +0s","kind":"today","person":{"name":"Birthday 03-22 00:00","date":"2000-03-22","time":"00:00"},"now":"2027-03-21T18:30:00Z","expected":true}
 {"name":"Birthday 02-28 23:30 today at 2100 anniversary +0s","kind":"today","person":{"name":"Birthday 02-28 23:30","date":"2000-02-28","time":"23:30"},"now":"2100-02-28T18:00:00Z","expected":true}
 {"name":"Birthday 02-29 23:30 today at 2024 anniversary +0s","kind":"today","person":{"name":"Birthday 02-29 23:30","date":"2000-02-29","time":"23:30"},"now":"2024-02-29T18:00:00Z","expected":true}
+{"name":"Birthday 02-28 02:37 today at 2026 anniversary +0s","kind":"today","person":{"name":"Birthday 02-28 02:37","date":"2000-02-28","time":"02:37"},"now":"2026-02-27T21:07:00Z","expected":true}

@@ -72,3 +72,4 @@
 {"name":"Birthday 03-22 02:37 next at 2099 anniversary +0s","kind":"next","person":{"name":"Birthday 03-22 02:37","date":"2000-03-22","time":"02:37"},"now":"2099-03-21T21:07:00Z","expected":4109346420000}
 {"name":"Birthday 11-12 02:37 next at 2104 anniversary +1s","kind":"next","person":{"name":"Birthday 11-12 02:37","date":"2000-11-12","time":"02:37"},"now":"2104-11-11T21:07:01Z","expected":4287416820000}
 {"name":"Birthday 02-28 02:37 next at 2104 anniversary +0s","kind":"next","person":{"name":"Birthday 02-28 02:37","date":"2000-02-28","time":"02:37"},"now":"2104-02-27T21:07:00Z","expected":4265212020000}
+{"name":"Birthday 02-29 23:30 next at 2030 anniversary +1s","kind":"next","person":{"name":"Birthday 02-29 23:30","date":"2000-02-29","time":"23:30"},"now":"2030-03-01T18:00:01Z","expected":1930154400000}

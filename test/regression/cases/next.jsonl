@@ -107,3 +107,5 @@
 {"name":"Birthday 01-01 02:37 next at 2027 anniversary +1s","kind":"next","person":{"name":"Birthday 01-01 02:37","date":"2000-01-01","time":"02:37"},"now":"2026-12-31T21:07:01Z","expected":1830287220000}
 {"name":"Birthday 11-12 00:00 next at 2099 anniversary +0s","kind":"next","person":{"name":"Birthday 11-12 00:00","date":"2000-11-12","time":"00:00"},"now":"2099-11-11T18:30:00Z","expected":4129641000000}
 {"name":"Birthday 06-13 02:37 next at 2027 anniversary +0s","kind":"next","person":{"name":"Birthday 06-13 02:37","date":"2000-06-13","time":"02:37"},"now":"2027-06-12T21:07:00Z","expected":1844456820000}
+{"name":"Birthday 01-01 00:00 next at 2027 anniversary +1s","kind":"next","person":{"name":"Birthday 01-01 00:00","date":"2000-01-01","time":"00:00"},"now":"2026-12-31T18:30:01Z","expected":1830277800000}
+{"name":"Birthday 02-28 23:30 next at 2024 anniversary +1s","kind":"next","person":{"name":"Birthday 02-28 23:30","date":"2000-02-28","time":"23:30"},"now":"2024-02-28T18:00:01Z","expected":1740765600000}

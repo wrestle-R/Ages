@@ -25,3 +25,4 @@
 {"name":"Birthday 02-29 13:15 turns 30 in 2030","kind":"age","person":{"name":"Birthday 02-29 13:15","date":"2000-02-29","time":"13:15"},"now":"2030-03-01T07:45:00Z","expected":30}
 {"name":"Birthday 02-29 23:30 turns 100 in 2100","kind":"age","person":{"name":"Birthday 02-29 23:30","date":"2000-02-29","time":"23:30"},"now":"2100-03-01T18:00:00Z","expected":100}
 {"name":"Birthday 03-22 13:15 turns 25 in 2025","kind":"age","person":{"name":"Birthday 03-22 13:15","date":"2000-03-22","time":"13:15"},"now":"2025-03-22T07:45:00Z","expected":25}
+{"name":"Birthday 03-01 02:37 turns 25 in 2025","kind":"age","person":{"name":"Birthday 03-01 02:37","date":"2000-03-01","time":"02:37"},"now":"2025-02-28T21:07:00Z","expected":25}

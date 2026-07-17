@@ -28,3 +28,4 @@
 {"name":"Birthday 03-01 02:37 turns 25 in 2025","kind":"age","person":{"name":"Birthday 03-01 02:37","date":"2000-03-01","time":"02:37"},"now":"2025-02-28T21:07:00Z","expected":25}
 {"name":"Birthday 11-12 23:30 turns 28 in 2028","kind":"age","person":{"name":"Birthday 11-12 23:30","date":"2000-11-12","time":"23:30"},"now":"2028-11-12T18:00:00Z","expected":28}
 {"name":"Birthday 12-31 02:37 turns 28 in 2028","kind":"age","person":{"name":"Birthday 12-31 02:37","date":"2000-12-31","time":"02:37"},"now":"2028-12-30T21:07:00Z","expected":28}
+{"name":"Birthday 12-31 13:15 turns 99 in 2099","kind":"age","person":{"name":"Birthday 12-31 13:15","date":"2000-12-31","time":"13:15"},"now":"2099-12-31T07:45:00Z","expected":99}

@@ -135,3 +135,4 @@
 {"name":"Birthday 03-22 00:00 next at 2100 anniversary -1s","kind":"next","person":{"name":"Birthday 03-22 00:00","date":"2000-03-22","time":"00:00"},"now":"2100-03-21T18:29:59Z","expected":4109337000000}
 {"name":"Birthday 03-22 02:37 next at 2100 anniversary +1s","kind":"next","person":{"name":"Birthday 03-22 02:37","date":"2000-03-22","time":"02:37"},"now":"2100-03-21T21:07:01Z","expected":4140882420000}
 {"name":"Birthday 01-01 00:00 next at 2027 anniversary +0s","kind":"next","person":{"name":"Birthday 01-01 00:00","date":"2000-01-01","time":"00:00"},"now":"2026-12-31T18:30:00Z","expected":1830277800000}
+{"name":"Birthday 09-30 23:30 next at 2025 anniversary +0s","kind":"next","person":{"name":"Birthday 09-30 23:30","date":"2000-09-30","time":"23:30"},"now":"2025-09-30T18:00:00Z","expected":1790791200000}

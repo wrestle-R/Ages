@@ -36,3 +36,4 @@
 {"name":"Birthday 03-01 13:15 turns 27 in 2027","kind":"age","person":{"name":"Birthday 03-01 13:15","date":"2000-03-01","time":"13:15"},"now":"2027-03-01T07:45:00Z","expected":27}
 {"name":"Birthday 03-22 13:15 turns 28 in 2028","kind":"age","person":{"name":"Birthday 03-22 13:15","date":"2000-03-22","time":"13:15"},"now":"2028-03-22T07:45:00Z","expected":28}
 {"name":"Birthday 11-12 00:00 turns 26 in 2026","kind":"age","person":{"name":"Birthday 11-12 00:00","date":"2000-11-12","time":"00:00"},"now":"2026-11-11T18:30:00Z","expected":26}
+{"name":"Birthday 11-12 13:15 turns 30 in 2030","kind":"age","person":{"name":"Birthday 11-12 13:15","date":"2000-11-12","time":"13:15"},"now":"2030-11-12T07:45:00Z","expected":30}
